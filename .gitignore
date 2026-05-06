@@ -1,0 +1,27 @@
+# === Build & Publish Output ===
+publish/
+installer/
+bin/
+obj/
+
+# === IDE & Editor ===
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# === Logs ===
+build-log.txt
+*.log
+
+# === OS ===
+Thumbs.db
+Desktop.ini
+
+# === Config (user-specific, should not be committed) ===
+config.json
+
+# === Temporary / Generated ===
+gen_*.py
+generated-images/
